@@ -2,16 +2,6 @@
 
 Aplikasi ini dibuat untuk memenuhi Tugas Mata Kuliah Desain & Analisis Algoritma. Program ini mensimulasikan penyelesaian **Knapsack Problem** menggunakan algoritma **Brute Force** dengan antarmuka grafis (GUI) interaktif berbasis Python (Tkinter).
 
-## 👨‍🎓 Identitas Mahasiswa
-
-| Atribut | Detail |
-| :--- | :--- |
-| **Nama** | Muhammad Hilmi |
-| **NPM** | 4524210066 |
-| **Problem** | Knapsack Problem |
-| **Algorithm** | Brute Force |
-| **Tanggal** | 5 Desember 2025 |
-
 ---
 
 ## 📖 Deskripsi Masalah
